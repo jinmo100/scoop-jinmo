@@ -7,7 +7,7 @@
         "url": "https://github.com/cheat-engine/cheat-engine/issues/60#issuecomment-467317576"
     },
     "url": "https://github.com/jinmo100/scoop-jinmo/releases/download/cheat-engine-7.7/CheatEngine77.7z",
-    "hash": "e23bb283fb4922c2f92458dfc4a66fc58f5c0e2f3ba75509a192a462eb04b737",
+    "hash": "56a1cd8a4fc91b95f80bfb680f7aeaa46471d95d4cd70dbeaeb0f418fa10243c",
     "shortcuts": [
         [
             "Cheat Engine.exe",
@@ -20,7 +20,7 @@
     ],
     "notes": [
         "Repacked from the official Cheat Engine 7.7.0.10621 installer after declining its software offers; unins000.* is removed.",
-        "Bundles the official Cheat Engine 7.7 Simplified Chinese translation pack (languages/zh_CN); the UI follows the system language, or start with --LANG zh_CN.",
+        "Bundles the official Cheat Engine 7.7 Simplified Chinese translation pack (languages/zh_CN) and presets languages/language.ini to PreferedLanguage=zh_CN, so the UI opens in Chinese; override with --LANG <locale> or edit language.ini.",
         "Manually maintained: upstream publishes only the bundled online installer, so checkver/autoupdate are intentionally omitted."
     ]
 }

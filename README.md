@@ -105,7 +105,7 @@ For the DSH side, the URL handler pairs with a custom editor in **Settings → S
 
 ## Install Cheat Engine 7.7
 
-The public `apps` 7.7 manifest is unusable (it points at the official online installer, which Scoop's `innounp` extraction turns into an empty app directory) and the official `extras` bucket stops at 7.6. This bucket repacks the files installed by the official Cheat Engine 7.7.0.10621 installer, with all extra software offers declined, into a portable 7z. The archive also bundles the official Cheat Engine 7.7 Simplified Chinese translation pack (`languages/zh_CN`), so the UI can follow the system language (or start with `Cheat Engine.exe --LANG zh_CN`).
+The public `apps` 7.7 manifest is unusable (it points at the official online installer, which Scoop's `innounp` extraction turns into an empty app directory) and the official `extras` bucket stops at 7.6. This bucket repacks the files installed by the official Cheat Engine 7.7.0.10621 installer, with all extra software offers declined, into a portable 7z. The archive also bundles the official Cheat Engine 7.7 Simplified Chinese translation pack (`languages/zh_CN`) and sets `languages/language.ini` to `PreferedLanguage=zh_CN`, so it opens in Chinese; edit that value or pass `--LANG <locale>` for another language. Installations made from the earlier archive need a reinstall to pick up the bundled Chinese support.
 
 ```powershell
 scoop uninstall cheat-engine
