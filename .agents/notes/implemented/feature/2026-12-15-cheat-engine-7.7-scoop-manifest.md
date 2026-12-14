@@ -88,3 +88,5 @@ Status: implemented
 - 通过 Scoop 快捷方式无参数启动（UIA 检查窗口读到「内存视图」「手动添加地址」「首次扫描」「文件(F)」等中文）验证默认中文；直接启动 64 位 exe 同样中文；关闭进程。
 - 内置中文包后本地复测（2026-12-15）：同步 bucket、清缓存并卸载重装 `jinmo/cheat-engine`，hash OK；安装目录 `languages\zh_CN` 有 12 个文件、`name.txt` 为「简体中文」；用 `cheatengine-x86_64.exe --LANG zh_CN` 启动后 UIA 读到中文菜单/按钮（如「首次扫描」「内存扫描选项」「文件(F)」），随后已关闭进程。
 - 内置中文包提交的 GitHub Actions：CI success（run 49407345469，commit `c031573`）；Excavator success（run 49407578789）。
+- 默认中文修复后的最终本地复测（2026-12-15）：同步 bucket、清缓存并重装，下载的归档 hash OK；安装目录 `languages\language.ini` 为 `PreferedLanguage=zh_CN`、`languages\zh_CN` 有 12 个文件；无参数通过 Scoop 快捷方式启动，UIA 读到中文界面（「内存视图」「手动添加地址」「首次扫描」「文件(F)」等），随后关闭进程。
+- 默认中文修复提交的 GitHub Actions：CI success（run 49411412585，commit `f723a86`）；Excavator success（run 49411633710）。
