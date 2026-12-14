@@ -64,3 +64,6 @@ Status: implemented
 - `7z t CheatEngine77.7z`：Folders 56，Files 357，Size 93,637,573，Compressed 17,598,167；SHA-256 与 manifest `hash` 一致。
 - 官方安装目录里 `cheatengine-x86_64.exe` 等三个主程序 FileVersion 为 `7.7.0.10621`，系统卸载项只有 `Cheat Engine 7.7`（无 RAV/VPN/Safer Web）。
 - manifest 通过 `python3 -m json.tool` 语法检查。
+- 本地 Scoop 实测（2026-12-15）：卸载 `extras` 的 7.6 后执行 `scoop install jinmo/cheat-engine`，下载资产 hash OK、7z 解压成功、两个快捷方式创建成功；`scoop list cheat-engine` 显示 `7.7 / jinmo`，主程序 FileVersion `7.7.0.10621`。
+- GitHub Actions：CI success（run 49403458237，commit `304921b`）；Excavator success（run 49404179124），未产生新提交。
+- 打包后已卸载并清理官方安装器写入的 `C:\Program Files\Cheat Engine`，系统无 Cheat Engine/推荐软件卸载项或残留进程。
