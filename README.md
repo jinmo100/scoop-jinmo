@@ -105,14 +105,14 @@ For the DSH side, the URL handler pairs with a custom editor in **Settings → S
 
 ## Install Cheat Engine 7.7
 
-The public `apps` 7.7 manifest is unusable (it points at the official online installer, which Scoop's `innounp` extraction turns into an empty app directory) and the official `extras` bucket stops at 7.6. This bucket repacks the files installed by the official Cheat Engine 7.7.0.10621 installer, with all extra software offers declined, into a portable 7z.
+The public `apps` 7.7 manifest is unusable (it points at the official online installer, which Scoop's `innounp` extraction turns into an empty app directory) and the official `extras` bucket stops at 7.6. This bucket repacks the files installed by the official Cheat Engine 7.7.0.10621 installer, with all extra software offers declined, into a portable 7z. The archive also bundles the official Cheat Engine 7.7 Simplified Chinese translation pack (`languages/zh_CN`), so the UI can follow the system language (or start with `Cheat Engine.exe --LANG zh_CN`).
 
 ```powershell
 scoop uninstall cheat-engine
 scoop install jinmo/cheat-engine
 ```
 
-The archive is published as a GitHub release asset of this repository (`CheatEngine77.7z`). The manifest is updated by hand (no `checkver`/`autoupdate`) because upstream does not publish a clean portable archive; when upstream releases a new version, rerun the official installer, decline the offers, repack, and update the manifest hash and release asset.
+The archive is published as a GitHub release asset of this repository (`CheatEngine77.7z`). The manifest is updated by hand (no `checkver`/`autoupdate`) because upstream does not publish a clean portable archive; when upstream releases a new version, rerun the official installer, decline the offers, repack it together with the official zh_CN translation pack, and update the manifest hash and release asset.
 
 ## Update
 
