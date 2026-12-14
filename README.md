@@ -103,6 +103,17 @@ Three opt-in scripts under `bin\winc\` wire Winc into Explorer and DSH. They onl
 
 For the DSH side, the URL handler pairs with a custom editor in **Settings → Side card → Open with**: name `Winc`, template `winc://open/?path={path}`, VSCode family off. The handler maps WSL paths to `\\wsl.localhost\<distro>\...`, so folders inside WSL open directly.
 
+## Install Cheat Engine 7.7
+
+The public `apps` 7.7 manifest is unusable (it points at the official online installer, which Scoop's `innounp` extraction turns into an empty app directory) and the official `extras` bucket stops at 7.6. This bucket repacks the files installed by the official Cheat Engine 7.7.0.10621 installer, with all extra software offers declined, into a portable 7z.
+
+```powershell
+scoop uninstall cheat-engine
+scoop install jinmo/cheat-engine
+```
+
+The archive is published as a GitHub release asset of this repository (`CheatEngine77.7z`). The manifest is updated by hand (no `checkver`/`autoupdate`) because upstream does not publish a clean portable archive; when upstream releases a new version, rerun the official installer, decline the offers, repack, and update the manifest hash and release asset.
+
 ## Update
 
 Update Scoop and the local bucket clone:
