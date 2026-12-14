@@ -77,3 +77,6 @@ Status: implemented
 - 本地 Scoop 实测（2026-12-15）：卸载 `extras` 的 7.6 后执行 `scoop install jinmo/cheat-engine`，下载资产 hash OK、7z 解压成功、两个快捷方式创建成功；`scoop list cheat-engine` 显示 `7.7 / jinmo`，主程序 FileVersion `7.7.0.10621`。
 - GitHub Actions：CI success（run 49403458237，commit `304921b`）；Excavator success（run 49404179124），未产生新提交。
 - 打包后已卸载并清理官方安装器写入的 `C:\Program Files\Cheat Engine`，系统无 Cheat Engine/推荐软件卸载项或残留进程。
+- 覆盖后的 Release 资产重新下载校验 SHA-256 与 manifest 一致（`e23bb283fb4922c2f92458dfc4a66fc58f5c0e2f3ba75509a192a462eb04b737`）。
+- 内置中文包后本地复测（2026-12-15）：同步 bucket、清缓存并卸载重装 `jinmo/cheat-engine`，hash OK；安装目录 `languages\zh_CN` 有 12 个文件、`name.txt` 为「简体中文」；用 `cheatengine-x86_64.exe --LANG zh_CN` 启动后 UIA 读到中文菜单/按钮（如「首次扫描」「内存扫描选项」「文件(F)」），随后已关闭进程。
+- 内置中文包提交的 GitHub Actions：CI success（run 49407345469，commit `c031573`）；Excavator success（run 49407578789）。
