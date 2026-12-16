@@ -1,5 +1,5 @@
 {
-    "version": "0.38.0",
+    "version": "0.38.1",
     "description": "Unofficial Tauri desktop client for DeepSeek Harness (DSH), with a managed runtime and preset plugins",
     "homepage": "https://github.com/dsh-tauri/deepseek-harness-desktop",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.38.0/Deepseek.Harness.Desktop_0.38.0_x64_en-US.msi",
-            "hash": "ed68d9a97651a78d695c11da9398a444d34248732b90b1d574d1994c1d1df22f"
+            "url": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/download/v0.38.1/Deepseek.Harness.Desktop_0.38.1_x64_en-US.msi",
+            "hash": "e15045a12cd9985738c668ded70c0a537363a5d11d864cb016931b60f9452afa"
         }
     },
     "extract_dir": "PFiles\\DSH Tauri",
