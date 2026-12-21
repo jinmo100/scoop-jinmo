@@ -1,5 +1,5 @@
 {
-    "version": "0.11.0-beta.4",
+    "version": "0.11.0-beta.5",
     "description": "A cross-platform private music playback service",
     "homepage": "https://github.com/any-listen/any-listen-desktop",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/any-listen/any-listen-desktop/releases/download/v0.11.0-beta.4/any-listen-0.11.0-beta.4-win_x64-green.7z",
-            "hash": "e874ca228f93106ca48bcbe7fbb53b0629da06cde27020e91a08bd0863f9c5d6"
+            "url": "https://github.com/any-listen/any-listen-desktop/releases/download/v0.11.0-beta.5/any-listen-0.11.0-beta.5-win_x64-green.7z",
+            "hash": "c8983e661ce0789667272fe031520f009d49fd3d862db35b2defcb86b3fe8759"
         }
     },
     "bin": [
